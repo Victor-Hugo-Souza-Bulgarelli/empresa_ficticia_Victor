@@ -7,7 +7,7 @@ export default function Contato() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert("Dados enviados com sucesso!");
+    alert("Mensagem enviada com sucesso!");
     setNome("");
     setEmail("");
     setMensagem("");
